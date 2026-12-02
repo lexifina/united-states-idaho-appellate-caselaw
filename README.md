@@ -1,6 +1,6 @@
 # US case law: The intermediate appellate courts of Idaho
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Idaho, United States, which global-law reads at `united-states/idaho-appellate/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Idaho, United States, which global-law reads at `united-states/idaho/appellate/caselaw/`.
 
 Every published opinion of the intermediate appellate courts of Idaho in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 4,118 decisions from 1982-01-19 to the end of the source (Idaho, P.3d).
